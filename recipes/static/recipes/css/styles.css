@@ -172,6 +172,7 @@ h1,h2,h3,h4{
 
 .recipe-list-item{
     max-width: 64rem;
+    height: fit-content;
 }
 
 .recipe-list-item:hover{
@@ -183,6 +184,11 @@ h1,h2,h3,h4{
 .recipe-title-container{
     padding: var(--spacing-gutter-medium);
     padding-bottom: 2rem;
+}
+
+.recipe-title-container a {
+  text-decoration: none;
+  color: var(--color-primary-dark);
 }
 
 .recipe-author{
@@ -245,6 +251,12 @@ h1,h2,h3,h4{
     filter: brightness(2);
 }
 
+.preparation-steps {
+  padding: var(--spacing-gutter-medium);
+}
+
+
+
 /*Footer CSS*/
 
 .main-footer {
@@ -264,5 +276,18 @@ h1,h2,h3,h4{
 
 .main-footer a:hover {
     filter: brightness(.8);
+}
+
+
+/*Recipes-view CSS*/
+
+.main-content-detail .recipe-list-item {
+  max-width: 84rem;
+  margin: 0 auto;
+}
+
+.main-content-detail .recipe-list-item:hover {
+  transform: scale(1);
+  box-shadow: -5px 5px 15px rgba(0, 0, 0, 0.2);
 }
 
